@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────────
+# Dependências do projeto: Sistema de Gestão Financeira Pessoal
+# Compatível com Python 3.12+ (incluindo 3.14)
+# ─────────────────────────────────────────────────────────────────
+
+# Framework web principal
+fastapi==0.115.12
+
+# Servidor ASGI de alta performance
+uvicorn[standard]==0.34.3
+
+# ORM para banco de dados
+sqlalchemy==2.0.40
+
+# Driver SQLite (nativo no Python, não precisa instalar)
+# Driver PostgreSQL - descomente quando migrar para produção:
+# psycopg2-binary==2.9.9
+
+# Gerenciamento de variáveis de ambiente
+python-dotenv==1.0.1
+
+# Validação e serialização de dados (Pydantic v2)
+pydantic>=2.13.0
+pydantic-settings>=2.0.0
+# Validação de e-mails
+email-validator==2.2.0
+
+# Biblioteca para trabalhar com datas (relativedelta para parcelas mensais)
+python-dateutil==2.9.0
